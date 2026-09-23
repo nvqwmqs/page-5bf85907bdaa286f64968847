@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "11da9042924d2aee1e69e45e",
+  "owner": "nvqwmqs",
+  "repo": "page-5bf85907bdaa286f64968847",
+  "title": "GCP",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "5bf85907bdaa286f64968847",
+      "a": "GCP",
+      "b": "稳定全球clash加速器",
+      "entity": "GCP",
+      "brand": "GCP",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3917918c130c493b196c4ecda77c7313c8d3f6ce3866627c9dcc396ecd74a13a",
+      "content": {
+        "primary_entity": "GCP",
+        "keyword1": "GCP",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备挑选。",
+          "AI_CLIENTS_TITLE": "客户端适配",
+          "AI_CLOSING_TEXT": "先选套餐再配设备，用得顺手。",
+          "AI_CLOSING_TITLE": "选好套餐轻松连接",
+          "AI_DESCRIPTION": "，面向需要跨区访问的用户提供多种订阅方案。基础版每月 100GB 流量、支持 3 台设备，适合轻量日常使用；旗舰版每月 300GB 流量、支持 5 台设备，并针对 IPLC 专线与流媒体解锁优化；团队版每月 1000GB 流量、支持 20 台设备，可定制企业路由。所有版本均提供按年付优惠，按需挑选设备数量与流量周期即可。",
+          "AI_FEATURES_INTRO": "套餐、设备与周期，一次讲清。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "按每月流量选：100GB、300GB 或 1000GB，覆盖轻度到团队级需求。",
+          "AI_FEATURE_TEXT_2": "按在线设备数选：3 台、5 台或 20 台，方便手机、电脑与平板同步使用。",
+          "AI_FEATURE_TEXT_3": "按周期成本选：月付灵活，年付更省，如基础版年付 ¥150。",
+          "AI_FEATURE_TITLE_1": "流量档位",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "计费周期",
+          "AI_GUIDE_INTRO": "三步完成准备与配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "GCP 提供基础版、旗舰版与团队版订阅，覆盖从个人轻量使用到企业多设备场景。每月 100GB 至 1000GB 流量、3 台至 20 台设备，按需选择月付或年付方案。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "流量与设备数灵活匹配",
+          "AI_HIGHLIGHT_3": "年付方案降低长期成本",
+          "AI_PLANS_INTRO": "对比流量、设备数与价格，选择适合自己的方案。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量、在线设备数量和预算，从基础版、旗舰版或团队版中选择。",
+          "AI_STEP_TEXT_2": "确认设备系统与当前套餐允许的在线数量，规划好手机、电脑或路由器上的使用方式。",
+          "AI_STEP_TEXT_3": "按照客户端文档导入订阅配置，完成节点选择与连接测试。",
+          "AI_STEP_TITLE_1": "挑选套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "GCP 订阅选择",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐周期。",
+          "AI_FAQ_QUESTION_1": "订阅信息如何导入客户端？",
+          "AI_FAQ_ANSWER_1": "获取订阅链接或配置信息后，在客户端中添加订阅或手动导入，具体步骤可参考对应客户端的使用文档。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时几台设备在线？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线，超出数量可能无法连接。",
+          "AI_FAQ_QUESTION_3": "月付和年付的套餐流量是否相同？",
+          "AI_FAQ_ANSWER_3": "同档位套餐的月付与年付流量和设备数相同，区别在于计费周期不同，年付版本按一整年计费。",
+          "AI_FAQ_QUESTION_4": "旗舰版和团队版主要多了什么？",
+          "AI_FAQ_ANSWER_4": "旗舰版增加 IPLC 专线与流媒体解锁，团队版提供 VIP 高带宽节点和企业定制路由，按场景选择即可。",
+          "AI_FAQ_QUESTION_5": "流量用完了怎么办？",
+          "AI_FAQ_ANSWER_5": "套餐内流量按月计算，用尽后可等待下月重置，或考虑升级到更高流量档位。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "eoowrfm.cn",
+    "host": "eoowrfm.cn"
+  },
+  "file_hashes": {
+    "index.html": "c3665fab7037a5e6e4ec744e1e6d9361fc3f9b7d5dc4ba0c0aea8cdc77e2da07",
+    "sitemap.xml": "4e94d10e8c7cf4004355ff495128a7d407fbdba0d3f3a476c132ab385156a5c7",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "68b0c287e526fe0a19862ec89ede599e559b7381eb4d357a209b2a9a89a50561",
+    "robots.txt": "5293110a5b9cad235de5683105c2ec4260de61ec0e11d7b950d4142cc2bc46d4",
+    "5ef8f50f314c682117d220eb36041113.txt": "ca4580bbd3d8fe780d68f042b2947e6176c2f03bcb5b2eaec1e53e60953986ee"
+  },
+  "revision": "b58dab8331dbecde7d50ee2e4dc1bc53c892ffab8650a5b0ae77941851cfb7c8"
+}
